@@ -1,56 +1,215 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Quantum Computing - Home</title>
+      <!-- Disable Right Click -->
+    <script>
+        document.addEventListener("contextmenu", function(e) {
+            e.preventDefault();
+        });
+    </script>
+
+    <!-- Disable F12, Ctrl+Shift+I, Ctrl+U -->
+    <script>
+        document.onkeydown = function(e) {
+
+            // F12
+            if (e.keyCode == 123) {
+                return false;
+            }
+
+            // Ctrl+Shift+I
+            if (e.ctrlKey && e.shiftKey && e.keyCode == 73) {
+                return false;
+            }
+
+            // Ctrl+U
+            if (e.ctrlKey && e.keyCode == 85) {
+                return false;
+            }
+        }
+    </script>
+
+    <style>
+
+        body {
+            background-color: #b8b8b8;
+            color: #222;
+            margin: 0;
+        }
+
+        .header {
+            background-color: #ffffff;
+            border-bottom: 2px solid #bcdffb;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .nav {
+            background-color: #f4fff7;
+            border: 1px solid #a8e6cf;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .nav a {
+            color: #2c3e50;
+            border: 1px solid #bcdffb;
+            padding: 8px;
+            margin: 10px;
+            background-color: #ffffff;
+            text-decoration: none;
+        }
+
+        .nav a:hover {
+            background-color: #dff5ff;
+            border: 1px solid #5dade2;
+        }
+
+        .section {
+            background-color: #ffffff;
+            border: 1px solid #bcdffb;
+            padding: 20px;
+            margin: 15px;
+        }
+
+        .section:hover {
+            background-color: #f0fbff;
+            border: 1px solid #5dade2;
+        }
+
+        img {
+            border: 1px solid #a8e6cf;
+            padding: 5px;
+            margin: 10px;
+            background-color: white;
+        }
+
+        .footer {
+            background-color: #ffffff;
+            border-top: 1px solid #bcdffb;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+        }
+
+    </style>
 </head>
-<body>
-    <img src="https://www.iaamonline.org/image/page_image/16248792577766Making%20Change%20That%20Matters%20=%20370%20X%20250.jpg" height="210" width="210">
-   <h1><mark>Artificial Intelligence 2026</mark></h1>
 
+<body oncontextmenu="return false;">
 
-<p><b>Artificial Intelligence</b> is transforming the world. This webshite explains the role of AI <mark>2026</mark>.</p>
-<hr>
-<h2>About Artificial Intelligence</h2>
-<p>Artificial Intelligence enables machines to perform tasks that require <u>human inteligence.</u> Ai systems can learn, analyze, and improve automatically.</p>
-<h2>Evolution of AI</h2>
-<p>Earlier AI was rule based. Modern AI is <mark>data driven.</mark>old approches are replaced by learning models.</p>
-<hr>
-<h2>Applications of AI</h2>
-<ul>
-    <li>Healthcare systems</li>
-    <li>Smart education</li>
-    <li>Autonmous vehicles</li>
-    <li>Cyber Security</li>
-    </ul>
-    <hr>
-<h1>Core AI Technologies</h1>
-<ul>
-    <li>Machine Learning</li>
-    <li>Deep Learning</li>
-    <li>Natural Language Processing</li>
-</ul>
-<hr>
-<h1>Improtant AI Terms</h1>
+<div class="header">
+    <h1>Quantum Computing</h1>
+    <p>Future Technology with Modern Design</p>
+</div>
 
+<div class="nav">
+    <a href="index.html">Home</a>
+    <a href="🔹 1. Qubit (Quantum Bit)
+	•	Normal computer me bit = 0 ya 1
+	•	Quantum computer me qubit = 0 bhi, 1 bhi, dono ek saath
 
-<h2>Machine Learning</h2>
-    <p>Machine learn from data without explicit programing.</p>
-<p>Neural Network</p>
-     <p>Brain-inspired system for pattern recognition.</p>
-<hr>
-<h1>AI Visual</h1>
-<img src="https://thumbs.dreamstime.com/z/advanced-ai-robot-corporate-work-environment-futuristic-artificial-intelligence-integrated-workplace-setting-360526642.jpg" height="210" width="210">
-<hr>
-<h1>AI and Mathematics</h1>
-<p>Ai uses staistics and probability Accuracy reach 95%. Learning rate may reduce from 10 to 10.</p>
-<hr>
-<h1>Expert Opinion</h1>
-<p>"Artificial Intelligence will define the future of innovation."</p>
-<hr>
-<h1>Conclusion:</h1>
-<p>Artficial Intelligence in <mark>2026</mark> is shaping smarter system and better desisions. Responsible use of AI is essentil.</p>
-<p>HTML Project- Artifical Intelligence 2026</p>
+👉 Isko bolte hain superposition
+
+Example:
+	•	Normal: Switch ON ya OFF
+	•	Quantum: Switch ON + OFF ek saath 🤯
+
+⸻
+
+🔹 2. Superposition
+	•	Qubit ek time pe multiple states me ho sakta hai
+	•	Matlab ek hi time pe bahut saare calculations possible
+
+👉 Isi wajah se quantum computers fast hote hain
+
+⸻
+
+🔹 3. Entanglement
+	•	Do qubits aapas me connected ho jate hain
+	•	Agar ek change hua → dusra automatically change ho jata hai (distance matter nahi karta)
+
+👉 Ye quantum ka sabse powerful concept hai
+
+⸻
+
+🔹 4. Quantum Gates
+	•	Jaise normal computer me logic gates hote hain (AND, OR)
+	•	Waise quantum me quantum gates hote hain
+
+Example:
+	•	Hadamard Gate → superposition banata hai
+	•	CNOT Gate → entanglement create karta hai
+
+⸻
+
+🔹 5. Measurement
+	•	Jab hum qubit ko measure karte hain
+	•	Tab wo superposition se collapse hoke 0 ya 1 ban jata hai
+
+👉 Matlab jab tak observe nahi karte, wo multiple states me hota hai
+
+⸻
+
+🔹 6. Quantum Parallelism
+	•	Ek time pe multiple calculations
+	•	Isliye complex problems (like cryptography, AI) me useful
+
+⸻
+
+🔹 Simple Summary 🧠
+	•	Qubit → 0 + 1 ek saath
+	•	Superposition → multiple states
+	•	Entanglement → qubits connected
+	•	Gates → operations
+	•	Measurement → final output
+">Concepts</a>
+    <a href="Quantum computing ka future kaafi powerful aur transformative mana ja raha hai. Is technology ki madad se medicine me naye drugs jaldi discover kiye ja sakte hain aur complex diseases ka treatment improve hoga. Cybersecurity me current encryption systems break ho sakte hain, lekin saath hi ultra-secure quantum encryption bhi develop hoga. Artificial Intelligence aur bhi fast aur efficient ho jayegi, jisse data analysis aur predictions better honge. Space research, climate modeling, finance, aur logistics jaise fields me bhi quantum computing se speed aur accuracy kaafi badh jayegi. Halanki abhi ye technology development stage me hai aur ise fully practical hone me kuch saal lag sakte hain, lekin future me ye duniya ko completely change kar sakti hai.">Future</a>
+</div>
+
+<div class="section">
+    <h2>Introduction</h2>
+    <p>
+        Quantum computing is a powerful technology that uses quantum physics
+        to perform calculations faster than classical computers.
+    </p>
+
+    <img src="https://static01.nyt.com/images/2023/06/20/multimedia/14quantum-01-jwqp/14quantum-01-jwqp-articleLarge.jpg?quality=75&auto=webp&disable=upscale" width="300">
+</div>
+
+<div class="section">
+    <h2>Importance</h2>
+    <p>
+        It helps solve complex problems in AI, science, and medicine.
+        Many big companies are investing in quantum research.
+    </p>
+</div>
+<div class="section">
+    <h2>Concepts of Quantum Computing</h2>
+    <p>
+        Quantum computing is based on key concepts like qubits, superposition,
+        entanglement, and quantum gates. Unlike classical bits (0 or 1),
+        qubits can exist in multiple states at the same time, making
+        computation faster and more powerful.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Future of Quantum Computing</h2>
+    <p>
+        The future of quantum computing is very promising. It can revolutionize
+        industries like cybersecurity, artificial intelligence, and drug discovery.
+        In the coming years, quantum computers may solve problems that are
+        impossible for today's computers.
+    </p>
+</div>
+
+<div class="footer">
+    <p>Quantum Project</p>
+</div>
+
 </body>
 </html>
